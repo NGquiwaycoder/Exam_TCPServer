@@ -1,0 +1,3 @@
+Link image: https://hub.docker.com/r/ngquiway/tcp_server_img
+ Build: docker build -t ngquiway/tcp_server_img .
+ Run: docker run -d -p 12345:12345 --name my_server_container ngquiway/tcp_server_img
